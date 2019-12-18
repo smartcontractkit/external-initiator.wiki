@@ -1,5 +1,3 @@
-## Tezos
-
 Babylonnet test SC addresses
 
 CL-test: `KT1KLQZsZFY86MxjUGDX6NdMusMaus5AFFQK`
