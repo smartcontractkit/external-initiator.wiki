@@ -1,6 +1,7 @@
 Babylonnet test SC addresses
 
 CL-test: `KT1KLQZsZFY86MxjUGDX6NdMusMaus5AFFQK`
+
 Relay (for calling CL-test from another SC): `KT1Jt7Q1isbRrQLNPjNU6Z74fKP2MUSAN4Kk`
 
 ### 1. Running the local node
