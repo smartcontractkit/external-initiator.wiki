@@ -4,6 +4,10 @@ CL-test: `KT1KLQZsZFY86MxjUGDX6NdMusMaus5AFFQK`
 
 Relay (for calling CL-test from another SC): `KT1Jt7Q1isbRrQLNPjNU6Z74fKP2MUSAN4Kk`
 
+You can use our hosted Tezos node: http://ec2-18-130-254-194.eu-west-2.compute.amazonaws.com:8732
+
+If you're using a hosted node, you can skip step 1.
+
 ### 1. Running the local node
 
 See the [official docs](https://tezos.gitlab.io/introduction/howtoget.html) for up-to-date details.
