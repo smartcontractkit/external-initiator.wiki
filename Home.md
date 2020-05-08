@@ -1,1 +1,1 @@
-Welcome to the external-initiator wiki!
+For information on how External Initiators work with Chainlink, check out the [Chainlink Wiki on External Initiators](https://github.com/smartcontractkit/chainlink/wiki/External-Initiators).
