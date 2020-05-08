@@ -19,11 +19,13 @@ case "my_blockchain":
 ```yaml
 external-initiator:
   command:
-    - '{"name":"my_blockchain-mock-http","type":"my_blockchain","url":"http://mock:8080/my_blockchain","refreshInterval":600}'
+    - '{"name":"my_blockchain-mock-http","type":"my_blockchain","url":"http://mock:8080/rpc/my_blockchain","refreshInterval":600}'
     - '{"name":"my_blockchain-mock-ws","type":"my_blockchain","url":"ws://mock:8080/ws/my_blockchain"}'
 ```
 
-RPC requests have URL endpoint `http://mock:8080/<blockchain>`, while WS requests have endpoint `ws://mock:8080/ws/<blockchain>`.
+RPC requests have URL endpoint `http://mock:8080/rpc/<blockchain>`, while WS requests have endpoint `ws://mock:8080/ws/<blockchain>`.
+
+For custom HTTP endpoints, use `http://mock:8080/http/<blockchain>`.
 
 * Last step is to run these tests. In `run_test`, add the scripts to run the tests for these endpoints:
 
