@@ -15,3 +15,12 @@ If the solidity function returns an array of addresses, the QAE initiator will i
 The address is provided in the job run as the defined response key (default: "value").
 
 If the array is empty, no job runs will be initiated.
+
+## Configuration
+
+The QAE endpoints can be configured with the following formats:
+
+- HTTP(s) RPC: `{"name":"name-here","type":"eth-query-and-execute","url":"http://endpoint/","refreshInterval":600}`
+- WS(S): `{"name":"name-here","type":"eth-query-and-execute","url":"ws://endpoint/"}`
+
+`refreshInterval` is number of seconds to wait between polling the endpoint.
