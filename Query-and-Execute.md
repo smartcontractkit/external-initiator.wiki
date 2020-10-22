@@ -24,3 +24,5 @@ The QAE endpoints can be configured with the following formats:
 - WS(S): `{"name":"name-here","type":"eth-query-and-execute","url":"ws://endpoint/"}`
 
 `refreshInterval` is number of seconds to wait between polling the endpoint.
+
+WS connections will poll on every new head.
