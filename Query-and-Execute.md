@@ -73,3 +73,33 @@ The QAE endpoints can be configured with the following formats:
 `refreshInterval` is number of seconds to wait between polling the RPC endpoint.
 
 WS connections will poll on every new block.
+
+### Example Job Spec (Boolean type)
+
+```JSON
+{
+    "initiators": [
+        {
+            "type": "external",
+            "params": {
+                "name": "chaininit",
+                "body": {
+                    "address": "0x1cB7441062D8fEFe57Efc0d62002D3f67a3B9C37",
+                    "endpoint": "name-here",
+                    "abi": [ { "inputs": [], "name": "canExecute", "outputs": [ { "internalType": "bool", "name": "", "type": "bool" } ], "stateMutability": "view", "type": "function" } ],
+                    "methodName": "canExecute"
+                }
+            }
+        }
+    ],
+    "tasks": [
+        {
+            "type": "EthTx",
+            "params": {
+                "address": "0x1cB7441062D8fEFe57Efc0d62002D3f67a3B9C37",
+                "functionSelector": "execute()"
+            }
+        }
+    ]
+}
+```
