@@ -1,10 +1,10 @@
-The Query and Execute initiator is meant to query an on-chain contract function, and execute a job with the returned data. If the returned value is an array, it will execute a job run for each element in the array.
+The Query and Execute initiator allows Chainlink nodes to be used as a decentralized monitoring and executing network. Nodes running this external initiator can point to any public smart contract function, determine if a condition is met, and execute a job run which can call another contract function to modify state. This initiator supports two types of polling functions, functions which return a Boolean value, and functions which return an array.
 
-## Type handling
+## Query Function Return Types
 
 ### Boolean
 
-If the solidity function returns a boolean value, the QAE initiator will only initiate a job run if the returned value is `true`.
+If the solidity function returns a Boolean value, the QAE initiator will only initiate a job run if the returned value is `true`.
 
 A return value of `false` is a no-op.
 
@@ -26,7 +26,7 @@ function execute() external {
 
 ### Array of addresses
 
-If the solidity function returns an array of addresses, the QAE initiator will initiate a job run for each address.
+If the Solidity function returns an array of addresses, the QAE initiator will initiate a job run for each address.
 
 The address is provided in the job run as the defined response key (default: "value").
 
@@ -67,9 +67,9 @@ function execute(address _user) external {
 
 The QAE endpoints can be configured with the following formats:
 
-- HTTP(s) RPC: `{"name":"name-here","type":"eth-query-and-execute","url":"http://endpoint/","refreshInterval":600}`
-- WS(S): `{"name":"name-here","type":"eth-query-and-execute","url":"ws://endpoint/"}`
+- HTTP(s) RPC: `{"name":"name-here","type":"eth-query-and-execute","url":"http://localhost:8545","refreshInterval":600}`
+- WS(S): `{"name":"name-here","type":"eth-query-and-execute","url":"ws://localhost:8546"}`
 
-`refreshInterval` is number of seconds to wait between polling the endpoint.
+`refreshInterval` is number of seconds to wait between polling the RPC endpoint.
 
-WS connections will poll on every new head.
+WS connections will poll on every new block.
