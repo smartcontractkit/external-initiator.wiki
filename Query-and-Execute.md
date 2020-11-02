@@ -1,3 +1,11 @@
+***
+
+## Renamed to _ETH Call_
+
+This initiator has been renamed and moved to: https://github.com/smartcontractkit/external-initiator/wiki/ETH-Call
+
+***
+
 The Query and Execute initiator allows Chainlink nodes to be used as a decentralized monitoring and executing network. Nodes running this external initiator can point to any public smart contract function, determine if a condition is met, and execute a job run which can call another contract function to modify state. This initiator supports two types of polling functions, functions which return a Boolean value, and functions which return an array.
 
 ## Query Function Return Types
