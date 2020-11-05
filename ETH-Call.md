@@ -82,7 +82,7 @@ WS connections will poll on every new block.
         {
             "type": "external",
             "params": {
-                "name": "chaininit",
+                "name": "ei-name-here",
                 "body": {
                     "address": "0x1cB7441062D8fEFe57Efc0d62002D3f67a3B9C37",
                     "endpoint": "name-here",
@@ -98,6 +98,36 @@ WS connections will poll on every new block.
             "params": {
                 "address": "0x1cB7441062D8fEFe57Efc0d62002D3f67a3B9C37",
                 "functionSelector": "execute()"
+            }
+        }
+    ]
+}
+```
+
+### Example Job Spec (address[] type)
+
+```JSON
+{
+    "initiators": [
+        {
+            "type": "external",
+            "params": {
+                "name": "ei-name-here",
+                "body": {
+                    "address": "0xA157885507c5C686B35B7b6c42412B19f9287F9E",
+                    "endpoint": "name-here",
+                    "abi": [ { "inputs": [], "name": "getDelinquentAddresses", "outputs": [ { "internalType": "address[]", "name": "", "type": "address[]" } ], "stateMutability": "view", "type": "function" } ],
+                    "methodName": "getDelinquentAddresses"
+                }
+            }
+        }
+    ],
+    "tasks": [
+        {
+            "type": "EthTx",
+            "params": {
+                "address": "0xA157885507c5C686B35B7b6c42412B19f9287F9E",
+                "functionSelector": "execute(address)"
             }
         }
     ]
