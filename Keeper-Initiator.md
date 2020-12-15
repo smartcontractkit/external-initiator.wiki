@@ -1,10 +1,10 @@
-The ETH Call initiator allows Chainlink nodes to be used as a decentralized monitoring and executing network. Nodes running this external initiator can point to any public smart contract function, determine if a condition is met, and execute a job run which can call another contract function to modify state. This initiator supports two types of polling functions, functions which return a Boolean value, and functions which return an array.
+The Keeper initiator allows Chainlink nodes to be used as a decentralized monitoring and executing network. Nodes running this external initiator can point to any public smart contract function, determine if a condition is met, and execute a job run which can call another contract function to modify state. This initiator supports two types of polling functions, functions which return a Boolean value, and functions which return an array.
 
 ## Query Function Return Types
 
 ### Boolean
 
-If the solidity function returns a Boolean value, the ETH Call initiator will only initiate a job run if the returned value is `true`.
+If the solidity function returns a Boolean value, the Keeper initiator will only initiate a job run if the returned value is `true`.
 
 A return value of `false` is a no-op.
 
@@ -26,7 +26,7 @@ function execute() external {
 
 ### Array of addresses
 
-If the Solidity function returns an array of addresses, the ETH Call initiator will initiate a job run for each address.
+If the Solidity function returns an array of addresses, the Keeper initiator will initiate a job run for each address.
 
 The address is provided in the job run as the defined response key (default: "value").
 
@@ -65,10 +65,10 @@ function execute(address _user) external {
 
 ## Configuration
 
-The ETH Call endpoints can be configured with the following formats:
+The Keeper endpoints can be configured with the following formats:
 
-- HTTP(s) RPC: `{"name":"name-here","type":"eth-call","url":"http://localhost:8545","refreshInterval":600}`
-- WS(S): `{"name":"name-here","type":"eth-call","url":"ws://localhost:8546"}`
+- HTTP(s) RPC: `{"name":"name-here","type":"keeper","url":"http://localhost:8545","refreshInterval":600}`
+- WS(S): `{"name":"name-here","type":"keeper","url":"ws://localhost:8546"}`
 
 `refreshInterval` is number of seconds to wait between polling the RPC endpoint.
 
