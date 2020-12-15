@@ -74,7 +74,7 @@ The Keeper endpoints can be configured with the following formats:
 
 WS connections will poll on every new block.
 
-### Example Job Spec (Boolean type)
+### Example Job Spec
 
 ```JSON
 {
@@ -85,9 +85,7 @@ WS connections will poll on every new block.
                 "name": "ei-name-here",
                 "body": {
                     "address": "0x1cB7441062D8fEFe57Efc0d62002D3f67a3B9C37",
-                    "endpoint": "name-here",
-                    "abi": [ { "inputs": [], "name": "canExecute", "outputs": [ { "internalType": "bool", "name": "", "type": "bool" } ], "stateMutability": "view", "type": "function" } ],
-                    "methodName": "canExecute"
+                    "upkeepId": "123"
                 }
             }
         }
@@ -96,38 +94,7 @@ WS connections will poll on every new block.
         {
             "type": "EthTx",
             "params": {
-                "address": "0x1cB7441062D8fEFe57Efc0d62002D3f67a3B9C37",
-                "functionSelector": "execute()"
-            }
-        }
-    ]
-}
-```
-
-### Example Job Spec (address[] type)
-
-```JSON
-{
-    "initiators": [
-        {
-            "type": "external",
-            "params": {
-                "name": "ei-name-here",
-                "body": {
-                    "address": "0xA157885507c5C686B35B7b6c42412B19f9287F9E",
-                    "endpoint": "name-here",
-                    "abi": [ { "inputs": [], "name": "getDelinquentAddresses", "outputs": [ { "internalType": "address[]", "name": "", "type": "address[]" } ], "stateMutability": "view", "type": "function" } ],
-                    "methodName": "getDelinquentAddresses"
-                }
-            }
-        }
-    ],
-    "tasks": [
-        {
-            "type": "EthTx",
-            "params": {
-                "address": "0xA157885507c5C686B35B7b6c42412B19f9287F9E",
-                "functionSelector": "execute(address)"
+                "address": "0x1cB7441062D8fEFe57Efc0d62002D3f67a3B9C37"
             }
         }
     ]
