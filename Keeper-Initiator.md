@@ -72,7 +72,9 @@ The Keeper endpoints can be configured with the following formats:
 
 `refreshInterval` is number of seconds to wait between polling the RPC endpoint.
 
-WS connections will poll on every new block.
+WS connections will poll on every new block after the cooldown period is completed.
+
+The block cooldown can be configured with the EI environment variable `EI_KEEPER_BLOCK_COOLDOWN` (number of blocks to cool down).
 
 ### Example Job Spec
 
