@@ -86,7 +86,7 @@ The block cooldown can be configured with the EI environment variable `EI_KEEPER
             "params": {
                 "name": "ei-name-here",
                 "body": {
-                    "address": "0x1cB7441062D8fEFe57Efc0d62002D3f67a3B9C37",
+                    "address": "0x1cB7441062D8fEFe57Efc0d62002D3f67a3B9C37", // UpkeepRegistry
                     "upkeepId": "123"
                 }
             }
@@ -96,7 +96,7 @@ The block cooldown can be configured with the EI environment variable `EI_KEEPER
         {
             "type": "EthTx",
             "params": {
-                "address": "0x1cB7441062D8fEFe57Efc0d62002D3f67a3B9C37"
+                "address": "0xEeeeeEeeeEeEeeEeEeEeeEEEeeeeEeeeeeeeEEeE" // Registry
             }
         }
     ]
