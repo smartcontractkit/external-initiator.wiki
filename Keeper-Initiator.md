@@ -86,6 +86,7 @@ The block cooldown can be configured with the EI environment variable `EI_KEEPER
             "params": {
                 "name": "ei-name-here",
                 "body": {
+                    "endpoint": "endpoint-configured-in-ei-here",
                     "address": "0x1cB7441062D8fEFe57Efc0d62002D3f67a3B9C37",
                     "upkeepId": "123"
                 }
